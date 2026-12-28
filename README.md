@@ -11,6 +11,10 @@
 
 ### 👉 https://dougan.token6688.com/
 
+[![豆干AI中转站：让 AI 为你制作视频](assets/dougan-ai-relay-home.png)](https://dougan.token6688.com/)
+
+> 豆干AI中转站首页：让静止的画面，开始讲故事。从参考素材，到镜头与成片。点击图片进入中转站。
+
 | 模型 | 时长 | 价格 |
 |---|---|---|
 | **Seedance 2.6** | 30 秒视频 | **只要 2 块** |
