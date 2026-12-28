@@ -1,0 +1,45 @@
+{
+  "accounts": {
+    "account-2": {
+      "auth_dir": "~/.config/douyin-open-cli-auth/account-2",
+      "douyin_id": "38816009994",
+      "name": "豆干聊ai工具领取",
+      "own_account_names": [
+        "豆干聊ai工具领取"
+      ]
+    },
+    "dou-gan-ai": {
+      "auth_dir": "~/.config/douyin-open-cli-auth/dou-gan-ai",
+      "douyin_id": "27866189813",
+      "name": "豆干ai",
+      "own_account_names": [
+        "豆干ai",
+        "豆干AI"
+      ]
+    }
+  },
+  "active_account": "account-2",
+  "confirmed_prices": {},
+  "entry_hint": "",
+  "full_auto_whitelist": [
+    "praise",
+    "pick_vote",
+    "sequel_100",
+    "new_pair_vote",
+    "tool_price",
+    "tool_where",
+    "tool_how",
+    "transform_pace",
+    "question",
+    "request",
+    "emoji",
+    "other"
+  ],
+  "mode": "full",
+  "no_links": true,
+  "rate_limit": {
+    "max_per_hour": 600,
+    "min_interval_seconds": 6,
+    "max_per_day": 4000
+  }
+}

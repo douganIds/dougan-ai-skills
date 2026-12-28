@@ -1,0 +1,42 @@
+Openverse API 实测记录（2026-12-20 15:46-16:02 CST）
+====================================================
+
+结论：测试窗口内匿名搜索全程被限流（HTTP 429），真实搜索结果与真实下载
+未能完成；search_whoosh.json 因此未生成（脚本在失败时不写假文件）。
+脚本管线已用离线模拟 API（按官方文档字段结构）完整验证，见同目录
+offline_verification.txt。
+
+首次 curl 实测：
+  GET https://api.openverse.org/v1/audio/?q=whoosh&page_size=5
+  -> HTTP 429 Too Many Requests
+  x-ratelimit-limit-anon_search: 10/day, available: 0
+  x-ratelimit-limit-anon_shared_network: 1/min, available: 0
+  x-ratelimit-limit-anon_burst: 100/min, available: 99
+  x-ratelimit-limit-anon_sustained: 1000/day, available: 928
+  Retry-After: 24911s
+  body: {"detail":"Request was throttled. Please register with our API
+         and respect the rate limits. ..."}
+
+后续间隔重试（whoosh 多次、pop 2 次；间隔 35-90 秒）：
+  全部 HTTP 429，Retry-After 在 13s 与 46605s 之间波动，说明 VM 共享
+  出口轮换：部分出口当日搜索配额已耗尽，部分出口分钟窗口被占。
+  click 未单独尝试（whoosh/pop 已证明显著限流，继续刷无意义）。
+  共约 15 次真实请求，0 次成功返回结果。可用条数：未知（不是 0 条
+  结果，而是 API 未返回）。
+
+脚本在每次 429 时均：stderr 打印 HTTP 429 + Retry-After + 响应体，
+退出码 1，未生成结果文件，未假装成功。
+
+补测方法（配额恢复后或注册凭据后）：
+  # 匿名（等数小时后重试）：
+  python3 ../sfx_search.py "whoosh" --limit 5 \
+      --out search_whoosh.json --download . --download-limit 1
+  python3 ../sfx_search.py "pop"   --limit 5
+  python3 ../sfx_search.py "click" --limit 5
+  ffprobe -v error -show_entries format=format_name,duration,size \
+      -show_entries stream=codec_name,sample_rate,channels <下载文件>
+
+  # 推荐：注册 Openverse API 拿 token（限额更高）：
+  export OPENVERSE_ACCESS_TOKEN=<token>
+  python3 ../sfx_search.py "whoosh" --limit 5 \
+      --out search_whoosh.json --download . --download-limit 1

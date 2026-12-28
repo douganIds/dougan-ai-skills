@@ -1,0 +1,11 @@
+.env
+*.env*
+*secret*
+*.pem
+*.key
+id_rsa*
+*credential*
+.venv/
+__pycache__/
+*.onnx
+*.bin

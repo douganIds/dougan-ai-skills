@@ -1,0 +1,12 @@
+# 《蘑菇森林双小人》复刻 (2026-12-25)
+
+- Source: 不鸣 Muse2.0对比片二创；蓝发+橙发可爱小人，背景换巨蘑菇森林，横版。Files: `workspace/your_files/蘑菇森林双小人复刻-2026-12-25/`, video project `workspace/video-projects/8996267b-45cc-5c56-af52-ac7136cb2b6e/`.
+- Confirmed copy: no opening brand-title sign, direct start. Blue holds a different beautiful forest-style sign each step (MU Video 2.0卖点：4分钱一秒/60秒直出/真实感一流/画质像真人实拍/全能参考最高20张参考图）, discards previous sign and pulls next from pocket; orange holds Seedance 2.6 sign. After each blue line a transparent air-arrow shoots left→right, orange pressed back and shrinks 85%→65%→50%→38%→~1/3. Step 5 orange throws sign away (never reappears), 捂肚口吐泡泡， surrender sign; recovery transition (blue pulls orange up, ~70%, bubbles散）; ending same height riding giant mushroom, 「走，做视频去！」forest sign, no ad slogan.
+- Asset iterations Dec 25: multiple rounds rejected for hands/proportion/no stepwise shrink/air-arrow direction/uniform signs; scene/characters/props must all lock, fusion images carry scene+props+characters+previous-version references and optimize from previous version. v14 scene-locked pack: 14 purpose-named files (~11.55MB zip), old versions kept for rollback.
+- Cuts: first 16.02s/1280×720 rejected — scene not locked, ending rough. He paused a regen (no quota spent), said镜头有点远； push-in assets (人物85-90%中全景） confirmed, current镜头推近版 18.02s/1280×720 delivered Dec 25, generation report says scene locked/signs clear/shrink-surrender-recovery smooth. 定版 and publish unconfirmed; never call定稿 until he confirms.
+
+## 2026-12-25 afternoon/evening update
+- Copy rewritten 豆包详细版+剧情节拍时序镜头 (S01 0.0-2.7s … S06 14.2-17.8s, ~17.8s, simple+detailed). 时序版资产 S01-S06 delivered (14 files); flaws S02橙~78.5% not 65%, S05「2.0」occluded.
+- External人物资产skill fused as reference layer only; his原融合法 stays the body, nothing dropped. Trial regen fixed S02 to 65% and S05 2.0 visible; minor hand/foot flaws.
+- v16全配套 23图+文案+人物卡 26文件； v17 with老李V9+visual-skills auto-called: rewritten copy + 23图全配套， no video. Residual: S04橙~42% slightly big, some arrows angled/laser-like. Asset confirmation / generate decision pending.
+- 推近版首帧封面 fixed: original first frame not white but no cover metadata + video start_time offset 0.021s made platform show white; 0.5s frame frozen 0.12s, new file 18.146s/1280×720 verified non-white. Rule written to video_editing_effects + short_video_production; he confirmed, no new video generated.

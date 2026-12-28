@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-21T03:28:41.057700+00:00",
+  "queue": [
+    {
+      "comment_id": "c_7715313600339954980_km",
+      "user": "km李景天",
+      "text": "来一个噢[比心]",
+      "video_title": "image2.6生图御姐限时返场",
+      "reply": "安排！下一条就上，蹲一下[比心]",
+      "min_interval_seconds": 6
+    },
+    {
+      "comment_id": "c_7715384654106316073_doumiao",
+      "user": "豆喵",
+      "text": "[看][看][看]",
+      "video_title": "黛玉也有发愁的时候，猴哥来解决",
+      "reply": "被你盯上了[看] 下一条继续整活，蹲一下。",
+      "min_interval_seconds": 6
+    }
+  ],
+  "held": []
+}

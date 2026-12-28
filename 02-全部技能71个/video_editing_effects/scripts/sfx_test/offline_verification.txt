@@ -1,0 +1,31 @@
+sfx_search.py 离线管线验证记录（2026-12-20）
+====================================================
+
+说明：真实 Openverse API 在测试窗口全程 429（见 API_THROTTLED_2026-12-20.txt），
+故用本地模拟服务器按官方文档的响应结构（result_count / results[]，条目含
+id/title/url/foreign_landing_url/license/license_version/license_url/
+duration(毫秒)/filetype/creator 等字段）验证脚本管线。
+模拟数据不是真实 Openverse 结果，不可当音效素材使用。
+
+验证项与结果：
+1. 搜索解析：模拟返回 2 条，脚本输出 JSON 列表 2 条，字段齐全
+   （title/url/foreign_landing_url/license/license_url/duration/
+   filetype/creator 等）。result_count=2 打印在 stderr。
+2. 毫秒转秒：duration 500ms -> 0.5s；1234ms -> 1.234s。正确。
+3. 下载成功：第 1 条下载到指定目录，JSON 带 local_path。
+4. 下载失败跳过：第 2 条直链 404，JSON 带 error="HTTP Error 404: Not Found"，
+   整批不中断，退出码 0。
+5. ffprobe 验证下载文件（模拟音频为 ffmpeg 生成的 880Hz 正弦 mp3）：
+   codec_name=mp3, sample_rate=44100, channels=1,
+   format_name=mp3, duration=0.500000, size=4615。
+6. 限流失败模式：模拟 429（Retry-After: 60）时，stderr 报错含
+   "HTTP 429 Too Many Requests; Retry-After: 60s"，退出码 1。
+7. 参数校验：--limit 0 -> 退出码 2；--type image -> 退出码 1
+   （暂只支持 audio），均不发网络请求。
+8. 可选鉴权：设 OPENVERSE_ACCESS_TOKEN 后请求带 Authorization 头，
+   离线回归测试通过（exit=0，下载与 ffprobe 正常）。
+9. python3 -m py_compile 通过；纯标准库 urllib，无第三方依赖。
+
+未验证项（等真实 API 可用后补测）：真实 whoosh/pop/click 返回条数、
+首条标题/授权/时长、真实文件下载与 ffprobe 规格、search_whoosh.json
+真实内容。补测命令见 API_THROTTLED_2026-12-20.txt。

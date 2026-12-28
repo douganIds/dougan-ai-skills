@@ -1,0 +1,8 @@
+name: "short_video_production"
+title: "Short Video Production"
+description: "Recreate reference videos and produce publishable short videos from copy the user confirmed on a card, with fusion asset配套 generation with image and copy auto checks, identity and proportion locks, quota accounting, measured verification, and file based acceptance of delegated generation before delivery, including 短视频复刻、豆包式细拆、逐镜表、反推提示词豆包详细版、资产图生成、融合法全配套、导演台预演、生图自动检查、文案自动检查、数字人舒服剪法、博主观察采集同步、文案确认卡与派单验收、简单版加详细版双份文案、时序镜头提示词、首帧封面、同脸检查、zip用途命名、开头无广告、结尾留遐想、原参考链接、封面重试补齐、采集自动拆解、创意库借鉴、分段连续性与逐句转写验收、心声闭嘴、质量优先不可以图快、检查3次自动重生、融合法为主官方为辅、参考图多张@Image绑定、导演图站位、人物群像统一、唯一版提示词标注最新版、派单详细版剧本、视频时长自动推荐、减少前摇、穿搭库可选关联、场景库导演图运镜库开头库自动更新、GitHub热门技能适配、博主拆解积压、每次交付全部预览、png格式、开头渲染边说边弹mp4预览、字幕配音对齐、价格窄遮挡、完整句不切、视线对着说话对象、复刻动作对版."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
