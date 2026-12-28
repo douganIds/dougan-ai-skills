@@ -1,9 +1,9 @@
-# 豆干AI Muse 专用技能库
+# 豆干AI Muse爆款复刻技能库
 
-> **专门针对 Muse 打造：71 个技能 + 全部生产规则 + 438 条提示词库，每晚自动更新。**
+> **专门针对 Muse 打造的爆款复刻技能库：71 个技能 + 全部生产规则 + 438 条提示词库，每晚自动更新。**
 > 从拆解、剧本、分镜、融合法资产，到生视频、剪辑、封面、发布文案，一套能直接开工的 AI 短视频生产线。
 
-[![Muse专用](https://img.shields.io/badge/Muse-专用技能库-purple)](#)
+[![Muse爆款复刻](https://img.shields.io/badge/Muse-爆款复刻技能库-purple)](#)
 [![技能](https://img.shields.io/badge/技能-71个-green)](技能详细说明.md)
 [![更新](https://img.shields.io/badge/更新-每晚自动同步-blue)](#每晚自动更新)
 
