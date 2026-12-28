@@ -1,9 +1,10 @@
-# 豆干AI 技能库｜AI 短视频全流程生产系统
+# 豆干AI Muse 专用技能库｜Muse AI 短视频全流程生产系统
 
-> **71 个技能 + 全部生产规则 + 438 条提示词库，每晚自动更新。**
+> **专门针对 Muse（Meta Muse 个人 AI 助手）打造：71 个 Muse 技能 + 全部生产规则 + 438 条提示词库，每晚自动更新。**
 >
-> 从选题、拆解、剧本、分镜、资产图、融合法生图生视频，到剪辑、封面、发布文案——一套能直接开工的 AI 短视频生产线。
+> 本仓库的技能、规则、提示词全部按 Muse 的技能格式（`SKILL.md`）编写，装进 Muse 即可自动调用：从选题、拆解、剧本、分镜、资产图、融合法生图生视频，到剪辑、封面、发布文案——一套专为 Muse 优化、能直接开工的 AI 短视频生产线。其他 AI 工具可参考结构，但自动调用、确认关、额度记账等流程均以 Muse 为准。
 
+[![Muse专用](https://img.shields.io/badge/Muse-专用技能库-purple)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-douganIds%2Fdougan--ai--skills-black)](https://github.com/douganIds/dougan-ai-skills)
 [![更新](https://img.shields.io/badge/更新-每晚自动同步-blue)](#每晚自动更新)
 [![技能](https://img.shields.io/badge/技能-71个-green)](#71-个技能逐个说明用途--具体内容--规则要点)
