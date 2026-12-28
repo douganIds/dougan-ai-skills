@@ -9,20 +9,20 @@
 [![技能](https://img.shields.io/badge/技能-71个-green)](技能详细说明.md)
 [![更新](https://img.shields.io/badge/更新-每晚自动同步-blue)](#每晚自动更新)
 
-## 🚀 豆干AI中转站：生图生视频骨折价
+## 🚀 豆干AI：生图生视频骨折价
 
 ### 👉 https://dougan.token6688.com/
 
-[![豆干AI中转站：让 AI 为你制作视频](assets/dougan-ai-relay-home.png)](https://dougan.token6688.com/)
+[![豆干AI：让 AI 为你制作视频](assets/dougan-ai-relay-home.png)](https://dougan.token6688.com/)
 
-> 豆干AI中转站首页：让静止的画面，开始讲故事。从参考素材，到镜头与成片。点击图片进入中转站。
+> 豆干AI首页：让静止的画面，开始讲故事。从参考素材，到镜头与成片。点击图片进入豆干AI。
 
 | 模型 | 时长 | 价格 |
 |---|---|---|
 | **Seedance 2.6** | 30 秒视频 | **只要 2 块** |
 | **Muse Video 2** | 30 秒视频 | **只要 1 块** |
 
-配合本仓库融合法流程：人物卡、场景、道具先锁定再生成，脸不漂、站位不乱；文案先确认再花额度，生图自动检查，返工少、总成本低。价格以中转站页面为准。
+配合本仓库融合法流程：人物卡、场景、道具先锁定再生成，脸不漂、站位不乱；文案先确认再花额度，生图自动检查，返工少、总成本低。价格以豆干AI页面为准。
 
 ## 71 个技能分类
 
@@ -68,7 +68,7 @@ cp -r 02-全部技能71个/* ~/workspace/custom-skills/
 1. 克隆仓库，把技能目录复制到 Muse 自定义技能目录（也可按分类只装一部分）。
 2. 读 `00-说明-先看这个.md`，把 `01-规则/AGENTS.md` 核心规则合并进你的 Muse 规则。
 3. 直接大白话下指令，如「拆解这个链接」「写 30 秒短剧文案」「生融合法资产图」，相关技能自动调用。
-4. 生成去中转站 https://dougan.token6688.com/（Seedance 2.6 30s 2 块 / Muse Video 2 30s 1 块），`git pull` 保持更新。
+4. 生成去豆干AI https://dougan.token6688.com/（Seedance 2.6 30s 2 块 / Muse Video 2 30s 1 块），`git pull` 保持更新。
 
 手把手版与常见问题：**[工作台与 Muse 集成详细教程](工作台与Muse集成详细教程.md)**
 
